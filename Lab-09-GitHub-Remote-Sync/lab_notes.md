@@ -1,0 +1,23 @@
+# Lab 9
+- **Course:** Fundamentals of Computer Science (26CSE0107)
+- **Student:** Jatin Sharma | B.E. CSE (1st Sem)
+
+
+### Title
+
+To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
+
+
+### Objective
+
+To equip students with core competencies in remote version control management using Git and GitHub, including linking local repositories to remote hosts, publishing code snapshots, cloning repositories, and synchronizing updates.
+
+Key Commands Covered:
+- git remote add origin <url>, git remote -v
+- git branch -M main
+- git push -u origin main
+- git clone <url> [dir]
+- git fetch <remote>, git pull origin main
+
+Source File Included:
+- lab09_github_sync.sh

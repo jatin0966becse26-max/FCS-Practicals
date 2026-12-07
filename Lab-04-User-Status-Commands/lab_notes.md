@@ -1,0 +1,23 @@
+# Lab 4
+- **Course:** Fundamentals of Computer Science (26CSE0107)
+- **Student:** Jatin Sharma | B.E. CSE (1st Sem)
+
+
+### Title
+
+Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options.
+
+
+### Objective
+
+To introduce students to Linux system administration, user session management, privilege escalation, system health monitoring, and terminal control commands, developing fundamental skills for auditing user activity and inspecting system resources.
+
+Key Commands Covered:
+- User Identity & Sessions: whoami, id (-u, -g, -G, -n), who (-H, -b, -a), tty (-s)
+- Privilege Escalation: su (-, -c), sudo (-u, -i, -l, -v, -k)
+- System Telemetry: uname (-a, -s, -r, -m), uptime (-p, -s), free (-h, -m, -g, -s), hostname (-i, -I, -f), date (-u, +FORMAT), cal (-3, -y, -j)
+- Help & History: man (-k, -f), help (-d, -m), history (-c, -d)
+- Terminal & Power: clear (-x), reboot (-f, -p)
+
+Source File Included:
+- lab04_user_status.sh

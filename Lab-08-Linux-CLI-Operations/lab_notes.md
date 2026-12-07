@@ -1,0 +1,22 @@
+# Lab 8
+- **Course:** Fundamentals of Computer Science (26CSE0107)
+- **Student:** Jatin Sharma | B.E. CSE (1st Sem)
+
+
+### Title
+
+To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
+
+
+### Objective
+
+To establish foundational skills for navigating the filesystem hierarchy, performing file and directory management, inspecting textual data, and utilizing built-in documentation to independently discover command parameters.
+
+Key Commands Covered:
+- Navigation: pwd, ls (-l, -a, -R), cd
+- File & Directory Management: mkdir (-p), touch, cp, mv, rm (-i, -r), rmdir
+- Viewing: cat (-n), less, head (-n), tail (-n)
+- Help System: whatis, --help, man, man -k
+
+Source File Included:
+- lab08_cli_operations.sh
